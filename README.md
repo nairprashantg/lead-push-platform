@@ -1,2 +1,2 @@
-# lead-push-platform-
+# lead-push-platform
 Lead Push platform
