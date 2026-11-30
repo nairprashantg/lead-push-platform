@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and coverage output
+dist/
+build/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Caches
+.npm
+.eslintcache
+.cache/
+.parcel-cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+secrets/
